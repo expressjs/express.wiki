@@ -72,6 +72,7 @@ The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unif
   - [Keystonejs](http://keystonejs.com/) -- A Node.js CMS and web application platform built on express and mongo.
   - [Maglev](https://github.com/seeden/maglev) -- Preconfigured simple NodeJS framework built on express 4.1 and mongoose with support of hierarchical role based access control.
   - [LoopBack](http://loopback.io) -- Powerful Node.js framework for creating APIs and easily connecting to backend data sources.
+  - [Gugamarket](http://www.gugamarket.com) -- NodeJS REST API with Gigya Social login integration. Built with Express, Mongoose, Swagger and other. It is also available via npm package manager.
 
 ## Boilerplate
 
