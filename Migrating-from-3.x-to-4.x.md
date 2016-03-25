@@ -204,7 +204,7 @@ The following have been deprecated since 4.0 and affect you when upgrading from 
  * deprecate `res.jsonp(status, obj)` -- use `res.status(status).jsonp(obj)` instead
  * deprecate `res.json(obj, status)` -- use `res.status.json(obj)` instead
    - the edge-case `res.json(status, num)` requires `res.status(status).json(num)`
- * deprecate `res.jsonp(obj, status)` -- use `res.status(status)jsonp(obj)` instead
+ * deprecate `res.jsonp(obj, status)` -- use `res.status(status).jsonp(obj)` instead
  * deprecate `res.send(status, body)` -- use `res.status(status).send(body)` instead
  * deprecate `res.redirect(url, status)` -- use `res.redirect(status, url)` instead
  * deprecate things with `depd` module
