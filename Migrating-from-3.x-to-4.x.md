@@ -36,6 +36,9 @@ if ('development' == env) {
    // configure stuff here
 }
 ```
+## `app.routes()`
+
+This method is no longer available. See [issue 2049](https://github.com/expressjs/express/issues/2049).
 
 ## `app.router`
 
