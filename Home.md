@@ -28,7 +28,7 @@ Misc modules that extend Express or provide useful utilities.
 
 Template engines that are Express compliant out of the box.
 
- - [Jade](http://github.com/visionmedia/jade) -- Haml inspired template engine
+ - [Pub](https://github.com/pugjs/pug) -- Haml inspired template engine
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
  - [hbs](http://github.com/donpark/hbs) -- adapter for Handlebars.js, an extension of Mustache.js template engine
@@ -76,7 +76,7 @@ The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unif
 
 ## Boilerplate
 
-  - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
+  - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade/Pug and more.
   - [express-mongoose-es6-rest-api](https://github.com/KunalKapadia/express-mongoose-es6-rest-api) -- A boilerplate application for building REST APIs using express and mongoose in ES6 with code coverage.
   - [express-site-template](https://github.com/langpavel/node-express-site-template) -- jade, stylus, sessions with redis
   - [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio) -- Boilerplate app supplying backbone, mongoose, and socket.io
