@@ -28,7 +28,7 @@ Misc modules that extend Express or provide useful utilities.
 
 Template engines that are Express compliant out of the box.
 
- - [Pub](https://github.com/pugjs/pug) -- Haml inspired template engine
+ - [Pug](https://github.com/pugjs/pug) -- Haml inspired template engine (formerly Jade)
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
  - [hbs](http://github.com/donpark/hbs) -- adapter for Handlebars.js, an extension of Mustache.js template engine
