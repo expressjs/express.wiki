@@ -23,6 +23,7 @@ Misc modules that extend Express or provide useful utilities.
  - [Express State](https://github.com/yahoo/express-state) -- Share configuration and state data of an Express app with the client-side via JavaScript.
  - [Express Shared Routes](https://github.com/hrajchert/express-shared-routes) -- Small library that let you name routes and easily create navigation components like menus and breadcrumbs.
  - [express-switch] (https://github.com/B3rn475/express-switch) -- express-switch is a pattern matching middleware for express
+ - [run-middleware] (https://github.com/AminaG/node-run-middleware) - Small utility to manually trigger (calling) express routres, from your code. 
 
 ## Template Engines
 
