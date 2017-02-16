@@ -21,7 +21,7 @@ use it and how.  Don't just repeat what's in the summary.
 
 ## Installation
 
-```sh
+```
 $ npm install module-name
 ```
 
