@@ -49,6 +49,7 @@ Template engines that are Express compliant out of the box.
  - [express-views-dom](https://github.com/adjohnson916/express-views-dom) -- A DOM view engine for Express.
  - [rivets-server](https://github.com/adjohnson916/rivets-server) -- Render Rivets.js templates on the server.
  - [Exbars](https://github.com/YoussefKababe/exbars) -- A flexible Handlebars view engine for Express
+ - [Liquidjs](https://github.com/harttle/liquidjs) -- A Liquid engine implementation for both Node.js and browsers
  
 The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
