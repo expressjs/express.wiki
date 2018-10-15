@@ -51,6 +51,7 @@ Template engines that are Express compliant out of the box.
  - [Exbars](https://github.com/YoussefKababe/exbars) -- A flexible Handlebars view engine for Express
  - [Liquidjs](https://github.com/harttle/liquidjs) -- A Liquid engine implementation for both Node.js and browsers
  - [express-tl](https://github.com/Drulac/express-tl/) -- A template-literal engine implementation for Express.
+ - [vuexpress](https://github.com/vuexpress/vuexpress) -- A Vue.js server side rendering engine for Express.js.
  
 The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
