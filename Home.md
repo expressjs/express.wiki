@@ -24,6 +24,7 @@ Misc modules that extend Express or provide useful utilities.
  - [Express Shared Routes](https://github.com/hrajchert/express-shared-routes) -- Small library that let you name routes and easily create navigation components like menus and breadcrumbs.
  - [express-switch] (https://github.com/B3rn475/express-switch) -- express-switch is a pattern matching middleware for express
  - [Express run middleware] (https://github.com/AminaG/node-run-middleware) - Small utility to manually trigger (calling) express routres, from your code. 
+ - [krauter](https://github.com/brandon-d-mckay/krauter) -- An extended Router that accepts strings/objects and generates middleware that performs parameterized database queries
 
 ## Template Engines
 
