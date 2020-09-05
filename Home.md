@@ -32,30 +32,7 @@ The Express `res.render` supports pluggable template engines. A list of compatib
 
 ## Frameworks built with Express
 
-The full list can be found at https://expressjs.com/en/resources/frameworks.html
-
-  - [Feathers](http://feathersjs.com) -- A minimal data driven wrapper that makes your app real-time in just a few lines.
-  - [base12](https://github.com/Skookum/base12) -- a [12factor.net](http://12factor.net) [web](https://github.com/host-gator/t/wiki/Go-Daddy-accused-of-obstruction-from-clients) app platform, built on express 3. Ported from our 2-year evolving boilerplate at Skookum Digital Works.
-  - [Monorail.js](https://github.com/runexec/Monorail.js) -- Ultra lightweight MVC framework for Node.js 
-  - [Locomotive](http://locomotivejs.org/) -- Powerful MVC framework for Node.js. Inspired by Ruby on Rails.
-  - [CompoundJS](http://compoundjs.com/) -- High-level MVC framework inspired by RoR
-  - [Calipso](https://github.com/cliftonc/calipso) -- A Content Management System based on Express & Mongoose
-  - [Derby](http://derbyjs.com/) -- A real-time, collaborative application framework
-  - [Bones](https://github.com/developmentseed/bones) -- A client/server application framework built with Express & Backbone
-  - [Matador](https://github.com/Obvious/matador) -- MVC framework by the guys at Twitter
-  - [Lemmy](https://github.com/rock-n-code/lemmy) -- 49% Motherfucker | 51% Son of a Bitch Node.js + Express + Mocha flexible project boilerplate for Javascript/Coffee-Script coders written in Makefile.
-  - [Mojito](https://github.com/yahoo/mojito) -- Yahoo's MVC framework
-  - [Moajs](https://github.com/moajs) -- Moajs is a full stack framework based expressjs、mongoose、bluebird、mocha.
-  - [Tower.js](http://towerjs.org/) -- Full Stack Web Framework for Node.js and the Browser. Modeled after Ruby on Rails. Built for the client and server from the ground up.
-  - [Railway-routes](https://github.com/1602/railway-routes) -- Low level library for generating Rails-style routes.
-  - [Chungking](https://github.com/olalonde/chungking) -- Low level library for using Rails-style controllers with Express.
-  - [sails.js](http://sailsjs.com) -- Realtime MVC framework which normalizes socket.io to Express routes and connect middleware.
-  - [Ghost](https://ghost.org/) -- Blogging platform.
-  - [Krakenjs](http://krakenjs.com/) -- A Node.js web application framework by PayPal.
-  - [Keystonejs](http://keystonejs.com/) -- A Node.js CMS and web application platform built on express and mongo.
-  - [Maglev](https://github.com/seeden/maglev) -- Preconfigured simple NodeJS framework built on express 4.1 and mongoose with support of hierarchical role based access control.
-  - [LoopBack](http://loopback.io) -- Powerful Node.js framework for creating APIs and easily connecting to backend data sources.
-  - [Gugamarket](http://www.gugamarket.com) -- NodeJS REST API with Gigya Social login integration. Built with Express, Mongoose, Swagger and other. It is also available via npm package manager.
+Many other frameworks in the Node.js ecosystem are built on top of Express itself. A list of these is on the [Express.js website Frameworks built on Express page](https://expressjs.com/en/resources/frameworks.html).
 
 ## Boilerplate
 
