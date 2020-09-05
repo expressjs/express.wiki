@@ -46,16 +46,4 @@ Many other frameworks in the Node.js ecosystem are built on top of Express itsel
 
 ## Middleware
 
-  - Visit the [Connect](https://github.com/senchalabs/connect/wiki) wiki for middleware.
-  - [Grant](https://github.com/simov/grant) -- OAuth middleware
-  - [Flashify](https://github.com/tehlulz/flashify) -- for rails type notifications
-  - [express-uncapitalize](https://github.com/jamiesteven/express-uncapitalize) -- redirect HTTP requests containing uppercase to a canonical lowercase form.
-  - [express-simple-cdn](https://github.com/jamiesteven/express-simple-cdn) -- easily use a CDN for your static assets, with multiple host support (ex. cdn1.host.com, cdn2.host.com).
-  - [static-expiry](https://github.com/paulwalker/connect-static-expiry) -- fingerprinted URLs/Caching Headers for static assets including external domain(s) support.
-  - [express-slash](https://github.com/ericf/express-slash) -- Express middleware for people who are anal about trailing slashes.
-  - [express-debug](https://github.com/devoidfury/express-debug) -- unobtrusive development tool that adds a tab with information about req, session, locals, and more to your application.
-  - [view-helpers](https://github.com/madhums/node-view-helpers) -- An express middleware that provides common helper methods to the views.
-  - [express-partial-response](https://github.com/nemtsov/express-partial-response) -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
-  - [connect-image-optimus] (https://github.com/msemenistyi/connect-image-optimus) -- Connect/Express middleware for optimal image serving. Switches to webp/jpegxr if possible.
-  - [express-formwork] (https://github.com/B3rn475/express-formwork) -- a completely asynchronous middleware for form validation and sanitization based on [validator] (https://github.com/chriso/validator.js)
-  - [server-components-express](https://github.com/pimterry/server-components-express) -- Express middleware to add helpers for rendering [server components](https://github.com/pimterry/server-components) and automatically set up [server-components-static](https://github.com/pimterry/server-components-static) to serve component static content.
+Express functionality is enhanced with middleware. A list of middleware is on the [Express.js website middleware page](https://expressjs.com/en/resources/middleware.html).
