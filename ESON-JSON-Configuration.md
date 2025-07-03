@@ -1,3 +1,5 @@
+> This content is OUTDATED/ARCHIVED. Please refer to the [website](https://expressjs.com) for up-to-date information.
+
 The [Extended-JSON](https://github.com/visionmedia/eson) library allows you to transform JSON using plugins, and comes with several plugins that are very useful for app configuration. 
 
 To get started, add `eson`:
