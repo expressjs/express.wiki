@@ -1,3 +1,5 @@
+> This content is OUTDATED/ARCHIVED. Please refer to the [website](https://expressjs.com) for up-to-date information.
+
 See [Express 4.x docs](http://expressjs.com/4x/api.html) for more examples and complete API documentation. You may also be interested in [Migrating from 3.x to 4.x](Migrating from 3.x to 4.x).
 
 ## removed bundled middleware
